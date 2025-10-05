@@ -1,0 +1,10 @@
+com\infotact\medicnote\repository\PrescriptionRepository.class
+com\infotact\medicnote\model\Patient.class
+com\infotact\medicnote\repository\PatientRepository.class
+com\infotact\medicnote\model\Prescription.class
+com\infotact\medicnote\repository\DoctorRepository.class
+com\infotact\medicnote\controller\PrescriptionController.class
+com\infotact\medicnote\config\SecurityConfig.class
+com\infotact\medicnote\controller\AuthController.class
+com\infotact\medicnote\model\Doctor.class
+com\infotact\medicnote\MedicnoteBackendApplication.class

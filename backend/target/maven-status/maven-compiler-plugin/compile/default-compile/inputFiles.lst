@@ -1,0 +1,11 @@
+C:\Users\polpa\Downloads\backend\src\main\java\com\infotact\medicnote\config\SecurityConfig.java
+C:\Users\polpa\Downloads\backend\src\main\java\com\infotact\medicnote\controller\AuthController.java
+C:\Users\polpa\Downloads\backend\src\main\java\com\infotact\medicnote\controller\PrescriptionController.java
+C:\Users\polpa\Downloads\backend\src\main\java\com\infotact\medicnote\MedicnoteBackendApplication.java
+C:\Users\polpa\Downloads\backend\src\main\java\com\infotact\medicnote\model\Doctor.java
+C:\Users\polpa\Downloads\backend\src\main\java\com\infotact\medicnote\model\Patient.java
+C:\Users\polpa\Downloads\backend\src\main\java\com\infotact\medicnote\model\Prescription.java
+C:\Users\polpa\Downloads\backend\src\main\java\com\infotact\medicnote\repository\DoctorRepository.java
+C:\Users\polpa\Downloads\backend\src\main\java\com\infotact\medicnote\repository\PatientRepository.java
+C:\Users\polpa\Downloads\backend\src\main\java\com\infotact\medicnote\repository\PrescriptionRepository.java
+C:\Users\polpa\Downloads\backend\src\main\java\com\infotact\medicnote\service\JwtService.java
